@@ -3,6 +3,9 @@ import ReactDOM from "react-dom";
 import "./index.css";
 import App from "./App";
 import reportWebVitals from "./reportWebVitals";
+import { applyTheme, getInitialTheme } from "./context/ThemeContext";
+
+applyTheme(getInitialTheme());
 
 ReactDOM.render(
   <React.StrictMode>
